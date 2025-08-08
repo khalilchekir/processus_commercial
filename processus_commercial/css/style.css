@@ -1,0 +1,164 @@
+/* Import a professional font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+/* Define color scheme and base styles */
+:root {
+    --plasteel-blue: #0d6efd;
+    --plasteel-dark: #212529;
+    --plasteel-light-grey: #f8f9fa;
+    --plasteel-medium-grey: #e9ecef;
+    --plasteel-text: #495057;
+    --plasteel-white: #ffffff;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--plasteel-light-grey);
+    color: var(--plasteel-text);
+    font-size: 14px;
+}
+
+.page-wrapper {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* --- Sidebar Navigation --- */
+.sidebar-wrapper {
+    background-color: var(--plasteel-dark);
+    width: 260px;
+    min-height: 100vh;
+    padding: 20px 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar-logo {
+    padding: 0 20px 20px 20px;
+    border-bottom: 1px solid #495057;
+    margin-bottom: 20px;
+}
+
+.sidebar-logo img {
+    max-height: 40px;
+}
+
+.sidebar-nav {
+    list-style: none;
+    padding-left: 0;
+    flex-grow: 1;
+}
+
+.sidebar-nav li a {
+    color: var(--plasteel-medium-grey);
+    text-decoration: none;
+    display: block;
+    padding: 12px 20px;
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+
+.sidebar-nav li a i {
+    margin-right: 15px;
+    font-size: 1.2rem;
+    vertical-align: middle;
+}
+
+.sidebar-nav li a:hover,
+.sidebar-nav li a.active {
+    background-color: var(--plasteel-blue);
+    color: var(--plasteel-white);
+}
+
+.sidebar-footer {
+    padding: 20px;
+    border-top: 1px solid #495057;
+    color: var(--plasteel-medium-grey);
+}
+
+/* --- Main Page Content --- */
+.page-content {
+    flex-grow: 1;
+    padding: 30px;
+}
+
+.card {
+    border: none;
+    border-radius: 0.75rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+/* --- Dashboard Widgets --- */
+.widget-card {
+    text-align: center;
+    padding: 20px;
+}
+
+.widget-card .widget-icon {
+    font-size: 3rem;
+    color: var(--plasteel-blue);
+    margin-bottom: 15px;
+}
+
+.widget-card h4 {
+    font-size: 2.5rem;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.widget-card p {
+    font-weight: 500;
+    color: #6c757d;
+}
+
+/* --- Enhanced Tables --- */
+.table {
+    border-collapse: separate;
+    border-spacing: 0;
+}
+.table thead th {
+    background-color: var(--plasteel-medium-grey);
+    border: none;
+    font-weight: 600;
+}
+.table tbody tr:hover {
+    background-color: #f1f5f9;
+}
+.table td, .table th {
+    vertical-align: middle;
+}
+
+.status-badge {
+    padding: 0.4em 0.7em;
+    border-radius: 0.25rem;
+    font-weight: 600;
+    color: white;
+}
+.status-badge.validated { background-color: #198754; }
+.status-badge.sent { background-color: #6c757d; }
+.status-badge.modified { background-color: #ffc107; color: black;}
+.status-badge.declined { background-color: #dc3545; }
+
+.action-icons a, .action-icons button {
+    font-size: 1.2rem;
+    color: #6c757d;
+    text-decoration: none;
+    margin: 0 5px;
+    transition: color 0.2s ease;
+    background: none;
+    border: none;
+    padding: 0;
+}
+.action-icons a:hover, .action-icons button:hover {
+    color: var(--plasteel-blue);
+}
+
+/* Login Page Styling */
+.auth-container {
+    max-width: 450px;
+    margin: 5% auto;
+    padding: 40px;
+    background-color: var(--plasteel-white);
+    border-radius: 0.75rem;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}

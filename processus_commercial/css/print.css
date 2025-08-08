@@ -1,0 +1,18 @@
+/* This stylesheet is only applied when printing */
+
+/* Hide the main navigation bar */
+.navbar {
+    display: none !important;
+}
+
+/* Hide the print button itself */
+#printButton {
+    display: none !important;
+}
+
+/* Optional: Ensure the main content uses the full page width */
+.container {
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
